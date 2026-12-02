@@ -1,6 +1,5 @@
 # Sentiment & Feature Gap Analysis of AI Assistant App Reviews
 
-M.Sc. thesis project (Big Data & Business Analytics, FOM Hochschule Essen):
 *User Sentiment Analysis of Google Play Reviews to Identify Feature Gaps and
 Improvement Areas in AI Assistant Applications*
 
